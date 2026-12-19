@@ -3,6 +3,8 @@
 A frontend-only, Lenskart-inspired eyewear shop, refactored from a single-file HTML demo into a modular React app.
 No backend: product data lives in `src/data`, and cart, wishlist, coupon and the simulated login session are saved in `localStorage`.
 
+<img width="864" height="1152" alt="Gemini_Generated_Image_e9e2dcb28be3373f" src="https://github.com/user-attachments/assets/f47bd4da-065b-4ca8-8c33-8101adfef14a" />
+
 ## Run locally
 
 ```bash
